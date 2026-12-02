@@ -26,7 +26,6 @@
 #include <QStyle>
 #include <QScreen>
 #include <QRect>
-#include <QDesktopWidget>
 #include <QSocketNotifier>
 #include <unistd.h>
 

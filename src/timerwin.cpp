@@ -22,7 +22,6 @@
  * THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
  */
 #include <QStyle>
-#include <QDesktopWidget>
 #include <QScreen>
 
 #include "icons.h"
