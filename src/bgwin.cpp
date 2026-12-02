@@ -28,7 +28,6 @@
 #include <QPixmap>
 #include <QScreen>
 #include <QWindow>
-#include <QDesktopWidget>
 
 #include "bgwin.h"
 

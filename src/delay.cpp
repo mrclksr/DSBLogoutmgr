@@ -25,7 +25,6 @@
 #include <QTimer>
 #include <QStyle>
 #include <QScreen>
-#include <QDesktopWidget>
 
 #include "icons.h"
 #include "delay.h"
